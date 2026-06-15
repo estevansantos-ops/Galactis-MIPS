@@ -156,6 +156,12 @@ powershell -ExecutionPolicy Bypass -File tools/generate_all.ps1
 
 ---
 
+## Team
+
+- [Estevan Teixeira Santos](https://github.com/estevansantos-ops)
+- [Letícia Akemi Ikemoto](https://github.com/akemiikemoto)
+- [Felipe Estevanatto](https://github.com/FelipeEstevanatto)
+
 ## Licença
 
 Este projeto foi desenvolvido para fins educacionais.
